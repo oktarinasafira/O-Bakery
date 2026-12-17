@@ -1,17 +1,18 @@
-# Design System & Blueprint — Editorial Dark Portfolio (`design.md`)
+# Design System & Blueprint — Warm Artisanal Bakery (`design.md`)
 
-Dokumen ini berisi spesifikasi desain (*design system*, token visual, tipografi, struktur layout, dan komponen) berdasarkan referensi desain portofolio bergaya **Editorial Dark Monochrome + Metallic Silver**.
+Dokumen ini berisi spesifikasi desain (*design system*, token warna, tipografi, layout, dan komponen) yang disusun berdasarkan referensi visual **Gourmet Desserts** bertema **Warm Artisanal Bakery & Soft Editorial Cream**.
 
 ---
 
 ## 1. Konsep & Arahan Visual
 
-- **Gaya Utama:** Editorial Dark Luxury, Modern Minimalist, High-Contrast Typography.
-- **Kesan Pertama:** Profesional, tegas, matang secara visual, dan berfokus pada karya (*work-first*).
+- **Gaya Utama:** Warm Artisanal Bakery, Soft Editorial Cream, Elevated Tactile Cards.
+- **Kesan Pertama:** Hangat, elegan, menggugah selera (*appetizing*), dan bersih seperti etalase toko kue butik.
 - **Motif Visual:**
-  - Permukaan gelap berlapis (*layered obsidian surfaces*) dengan border garis tipis (*hairline borders*).
-  - Aksen cahaya metalik (*brushed silver gradient*) pada tombol utama dan banner CTA.
-  - Elemen dekoratif halus berupa garis lengkung orbital (`1px`) dan ikon bintang 4-sudut (`✦`) yang dipakai secukupnya sebagai pemanis visual.
+  - Latar belakang krem hangat (*parchment / vanilla cream*) dengan pencahayaan lembut di area hero.
+  - Kartu produk berwarna krem gading lembut dengan sudut membulat dan bayangan halus sehingga tampak timbul (*floating tactile cards*).
+  - **Variasi Kartu Kontras Gelap (*Dark Espresso Card*):** Produk tertentu atau produk unggulan (seperti varian cokelat/unggulan di kolom paling kanan) menggunakan latar cokelat espresso gelap untuk memberi ritme visual sekaligus menjadi titik fokus mata.
+  - Seluruh elemen di dalam kartu (foto, judul, harga, tombol) disusun **rata tengah** (*center-aligned*).
 
 ---
 
@@ -20,23 +21,25 @@ Dokumen ini berisi spesifikasi desain (*design system*, token visual, tipografi,
 ### Palet Warna
 | Token | Nilai | Penggunaan |
 | :--- | :--- | :--- |
-| `--bg-base` | `#0C0E12` | Latar belakang utama halaman |
-| `--bg-surface` | `#15181E` | Latar belakang kartu, panel stats, dan section box |
-| `--bg-surface-elevated` | `#1B1F27` | Hover state kartu atau badge tool |
-| `--bg-radial-glow` | `radial-gradient(circle, rgba(255,255,255,0.06) 0%, transparent 70%)` | Pencahayaan lembut di belakang foto hero & CTA |
-| `--border-subtle` | `rgba(255, 255, 255, 0.08)` | Border default kartu dan garis pemisah (*divider*) |
-| `--border-hover` | `rgba(255, 255, 255, 0.22)` | Border saat hover pada kartu interaktif |
-| `--text-primary` | `#F4F4F5` | Judul display, angka metrik, dan teks utama |
-| `--text-secondary` | `#A1A1AA` | Deskripsi paragraf dan teks pendukung |
-| `--text-muted` | `#71717A` | Label kategori, caption uppercase, dan footer |
-| `--accent-metallic` | `linear-gradient(135deg, #F8FAFC 0%, #CBD5E1 48%, #94A3B8 100%)` | Tombol CTA utama (*Let's Talk*, *View My Work*, *Let's Work Together*) |
-| `--accent-text-on-light` | `#0C0E12` | Teks di dalam tombol metalik terang |
+| `--bg-base` | `#EFE0C8` | Latar belakang utama halaman (krem hangat) |
+| `--bg-gradient` | `linear-gradient(180deg, #F5E9D6 0%, #EAD5B5 100%)` | Gradasi latar belakang halus dari atas ke bawah |
+| `--bg-hero-glow` | `radial-gradient(circle at 70% 35%, #FAF3E6 0%, transparent 60%)` | Pencahayaan lembut di belakang foto produk utama pada hero |
+| `--bg-card-light` | `#F7EFE2` | Permukaan kartu produk standar (krem gading terang) |
+| `--bg-card-dark` | `#2E2A25` | Permukaan kartu aksen gelap (*espresso*) untuk produk spesial/unggulan |
+| `--text-primary` | `#2B2520` | Teks judul produk, harga, dan menu navigasi di atas latar terang |
+| `--text-secondary` | `#5E544A` | Teks deskripsi hero dan informasi pendukung (berat/stok) |
+| `--text-accent-gold` | `#B58E52` | Warna emas-karamel pada judul display hero (*GOURMET DESSERTS*) |
+| `--text-on-dark` | `#F7EFE2` | Teks judul dan harga di atas kartu gelap (`--bg-card-dark`) |
+| `--text-muted-on-dark` | `#C8BEB2` | Informasi pendukung di atas kartu gelap |
+| `--btn-bg` | `#3A352F` | Latar tombol kapsul utama (*View Menu*, *Add to Cart* / *Pesan*) |
+| `--btn-bg-hover` | `#26221E` | Warna tombol saat disentuh (*hover*) |
+| `--btn-text` | `#FAF3E6` | Teks di dalam tombol gelap |
 
 ### Border Radius & Shadow
-- `--radius-sm`: `8px` (badge/tile tool kecil)
-- `--radius-md`: `14px` (kartu proyek & panel bagian dalam)
-- `--radius-lg`: `20px` (panel stats bar, process bar, & banner CTA)
-- `--radius-pill`: `9999px` (tombol kapsul & tombol panah lingkaran `↗`)
+- `--radius-card`: `16px` (sudut membulat kartu produk)
+- `--radius-pill`: `9999px` (tombol kapsul *View Menu* dan tombol aksi di dalam kartu)
+- `--shadow-card`: `0 10px 28px rgba(68, 48, 24, 0.10)` (bayangan hangat lembut di bawah kartu)
+- `--shadow-btn`: `0 4px 12px rgba(43, 37, 32, 0.18)` (bayangan halus tombol)
 
 ---
 
@@ -44,104 +47,47 @@ Dokumen ini berisi spesifikasi desain (*design system*, token visual, tipografi,
 
 | Peran | Rekomendasi Font | Ukuran & Gaya |
 | :--- | :--- | :--- |
-| **Monogram Brand** | `Playfair Display` / `Cormorant Garamond` | `24px–28px`, Serif, kontras tinggi (contoh: `OS`) |
-| **Hero Display Title** | `Oswald` / `Anton` / `Bebas Neue` | `clamp(3.2rem, 8vw, 6.5rem)`, Uppercase, `font-weight: 700`, `line-height: 0.92`, `letter-spacing: -0.02em` |
-| **Section Title / Eyebrow** | `Inter` / `Plus Jakarta Sans` | `12px–14px`, Uppercase, `letter-spacing: 0.12em`, `font-weight: 600`, warna `--text-muted` |
-| **Card Title** | `Plus Jakarta Sans` / `Inter` | `20px–24px`, `font-weight: 600`, `line-height: 1.2` |
-| **Metric Number** | `Plus Jakarta Sans` | `36px–44px`, `font-weight: 700`, `letter-spacing: -0.03em` |
-| **Body & Deskripsi** | `Inter` | `14px–15px`, `line-height: 1.6`, warna `--text-secondary` |
+| **Navbar Menu** | `Plus Jakarta Sans` / `Inter` | `11px–12px`, Uppercase, `letter-spacing: 0.14em`, `font-weight: 500`, rata tengah |
+| **Hero Display Title** | `Cormorant Garamond` / `Playfair Display` | `clamp(2.5rem, 6vw, 4.25rem)`, Uppercase, `font-weight: 500`, `line-height: 1.05`, `letter-spacing: 0.04em`, warna `--text-accent-gold` |
+| **Hero Subtitle / Body** | `Inter` / `Plus Jakarta Sans` | `14px–15px`, `line-height: 1.55`, warna `--text-secondary` |
+| **Card Title** | `Cormorant Garamond` / `Plus Jakarta Sans` | `18px–20px`, `font-weight: 600`, `line-height: 1.25`, rata tengah |
+| **Harga & Info Tambahan** | `Inter` | `13px–14px`, `font-weight: 500`, rata tengah (contoh: `$8.00 · 150g` atau `Rp55.000 · Tersedia: 12`) |
+| **Button Label** | `Inter` / `Plus Jakarta Sans` | `12px–13px`, `font-weight: 500–600`, warna `--btn-text` |
 
 ---
 
 ## 4. Layout Grid & Spacing
 
-- **Container Maksimal:** `1160px` (`margin: 0 auto`, `padding: 0 24px`).
-- **Jarak Antar Section:** `80px–100px` di desktop, `56px` di mobile.
-- **Gap Grid Standar:** `20px–24px`.
+- **Container Maksimal:** `1120px` (`margin: 0 auto`, `padding: 0 24px`).
+- **Jarak Antar Section:** `48px–64px` antara hero dan grid produk.
+- **Grid Katalog Produk:**
+  - **Desktop (`>= 1024px`):** **4 kolom** (`repeat(4, 1fr)`), jarak antar kartu (`gap`) `20px`.
+  - **Tablet (`640px – 1023px`):** **2 kolom** (`repeat(2, 1fr)`), `gap` `18px`.
+  - **HP (`< 640px`):** **1 kolom** (atau **2 kolom** ringkas), tinggi tombol minimal `44px` agar mudah ditekan.
 
 ---
 
 ## 5. Struktur & Spesifikasi Tiap Section
 
-### A. Navbar (Sticky Top)
-- **Struktur 3 Bagian (Flexbox `space-between`):**
-  1. **Kiri:** Logo monogram serif (misal `OS`).
-  2. **Tengah/Kanan:** Menu teks uppercase (`WORK`, `CAPABILITIES`, `ABOUT`, `CONTACT`) berukuran `12px`, `letter-spacing: 0.1em`.
-  3. **Paling Kanan:** Tombol pill metalik `LET'S TALK ↗`.
+### A. Navbar (Top Center)
+- **Struktur:** 1 baris menu teks rata tengah di bagian paling atas halaman (`HOME`, `MENU`, `ABOUT`, `DELIVERY`, `LOCATIONS`, `CONTACT`) tanpa latar kotak atau garis pembatas.
+- Jarak antar tautan `24px–32px` di desktop; di HP dapat disederhanakan atau digeser horizontal.
 
-### B. Hero Section (Editorial Split + Portrait Overlap)
-- **Grid:** 2 kolom asimetris (`1.15fr 0.85fr`).
-- **Kolom Kiri:**
-  - *Eyebrow text* uppercase (`DIGITAL EXPERIENCES THAT INSPIRE`).
-  - Judul raksasa 2 baris (*condensed bold uppercase*, contoh: `DIGITAL` / `DESIGNER`).
-  - Deskripsi singkat maksimal 2 baris.
-  - 2 aksi sejajar: tombol utama persegi/pill metalik (`VIEW MY WORK ↗`) + tombol sekunder teks/ikon (`DOWNLOAD RESUME ↓`).
-- **Kolom Kanan:**
-  - Foto portrait bernuansa editorial/monokrom yang menyatu dengan background gelap (*subtle vignette/fade* di tepi bawah).
-  - Garis lengkung orbital tipis + ikon `✦` di sisi kanan foto.
-  - Label status ketersediaan di pojok kanan bawah hero (`AVAILABLE FOR` / `FREELANCE` / `PROJECTS ↗`).
+### B. Hero Section (2 Kolom Asimetris)
+- **Grid:** `1fr 1.1fr` di desktop (di HP ditumpuk vertikal: foto di atas atau teks di atas).
+- **Kolom Kiri (Teks & Aksi):**
+  - Rata tengah terhadap blok teks:
+  - Judul besar 2 baris (`GOURMET` / `DESSERTS`) berwarna emas-karamel.
+  - Deskripsi singkat 3 baris di bawah judul.
+  - 1 tombol kapsul gelap (`View Menu`) dengan padding nyaman (`12px 32px`).
+- **Kolom Kanan (Visual Produk Utama):**
+  - Foto produk utama berukuran besar (misal croissant atau signature cake) dengan bayangan lembut yang menyatu langsung dengan latar belakang krem.
 
-### C. Metrics / Social Proof Bar (4 Kolom)
-- Satu panel `--bg-surface` dengan `border-radius: 20px` dan `border: 1px solid var(--border-subtle)`.
-- Dibagi menjadi 4 kolom sejajar dengan pemisah vertikal `1px solid var(--border-subtle)`.
-- Isi per kolom (rata tengah):
-  1. Ikon outline kecil (`18px`)
-  2. Angka besar (`6+`, `40+`, `18+`, `12` — atau disesuaikan untuk fresh graduate seperti jumlah proyek, sertifikat, studi kasus, dan tools)
-  3. Label uppercase kecil di bawah angka
-
-### D. Featured Work (Grid 3 Kartu Visual)
-- **Header Section:** Kiri judul `FEATURED WORK`, kanan tautan `EXPLORE ALL PROJECTS →`.
-- **Grid:** `repeat(3, 1fr)` di desktop.
-- **Struktur Kartu Proyek:**
-  - Rasio kartu mendekati `1:1` atau `4:4.2` dengan background mockup/preview visual karya.
-  - Overlay gelap dari bawah ke atas (`linear-gradient(to top, rgba(12,14,18,0.92), transparent 65%)`) agar teks terbaca jelas.
-  - **Pojok kiri bawah:** Judul proyek (2 baris) + tag kategori uppercase kecil di bawahnya.
-  - **Pojok kanan bawah:** Tombol lingkaran outline (`40px × 40px`) berisi ikon panah `↗`.
-  - **Hover:** Border lebih terang + ikon `↗` bergeser halus `2px–3px`.
-
-### E. Capabilities, Tools & Education (Bento 2 Kolom)
-- **Kolom Kiri (~55%) — `CORE CAPABILITIES`:**
-  - Grid `2 × 3` tanpa box berat (bersih di atas canvas gelap).
-  - Tiap item berisi: ikon outline di kiri, judul uppercase (`UI/UX DESIGN`, `WEB DESIGN`, `BRANDING`, `INTERACTION DESIGN`, `DESIGN SYSTEMS`, `PROTOTYPING`), serta deskripsi singkat 2–3 baris.
-- **Kolom Kanan (~45%) — 2 Kartu Bertumpuk:**
-  1. **`TOOLS & TECHNOLOGIES`:** Grid `3 × 3` berisi tile ikon + nama tool (`Figma`, `HTML/CSS`, `JavaScript`, dll.).
-  2. **`CERTIFICATIONS & EDUCATION`:** Daftar vertikal dengan garis pemisah tipis; tiap baris menampilkan badge ikon, nama sertifikasi/gelar, serta institusi & tahun.
-
-### F. My Design Process (Stepper 5 Langkah)
-- Satu panel horizontal penuh (`--bg-surface`, `border-radius: 20px`).
-- Grid 5 kolom (`01 DISCOVER` → `02 DEFINE` → `03 DESIGN` → `04 DEVELOP` → `05 DELIVER`) dengan garis panah tipis antar langkah.
-- Tiap kolom berisi: nomor & judul langkah, deskripsi 2 baris, dan ikon outline di bagian bawah.
-
-### G. Bottom CTA Banner (`LET'S CREATE SOMETHING EXTRAORDINARY`)
-- Panel penuh dengan efek sorotan cahaya diagonal lembut di sisi kiri.
-- **Layout 3 Kolom di dalam Banner:**
-  1. **Kiri:** Headline condensed uppercase besar (`LET'S CREATE SOMETHING EXTRAORDINARY`) + aksen `✦`.
-  2. **Tengah:** Kalimat ajakan singkat + tombol metalik `LET'S WORK TOGETHER ↗`.
-  3. **Kanan:** Daftar info kontak berikon (Email, WhatsApp/Telepon, Lokasi, Website/LinkedIn).
-
-### H. Footer
-- Baris tunggal sejajar (`space-between`):
-  - **Kiri:** Teks hak cipta (`© 2026 Oktarina Safira. All Rights Reserved.`).
-  - **Kanan:** Label `LET'S CONNECT` diikuti deretan ikon sosial media berukuran kecil.
-
----
-
-## 6. Aturan Responsif
-
-| Breakpoint | Penyesuaian Layout |
-| :--- | :--- |
-| **Desktop (`>= 1024px`)** | Semua grid multi-kolom aktif penuh (Hero 2 kolom, Stats 4 kolom, Projects 3 kolom, Capabilities+Tools 2 kolom, Process 5 kolom). |
-| **Tablet (`768px – 1023px`)** | Stats bar menjadi `2 × 2`, Featured Work menjadi `2` kolom, Capabilities & Tools bertumpuk vertikal (`1` kolom), Process menjadi `2–3` kolom wrap. |
-| **Mobile (`< 768px`)** | Semua section menjadi **1 kolom**. Foto hero diposisikan rapi di atas atau di bawah judul tanpa overlap berlebihan, navbar diringkas, dan ukuran judul display diturunkan menggunakan `clamp()`. |
-
----
-
-## 7. Catatan Adaptasi untuk Portofolio Oktarina Safira
-
-Jika desain ini diterapkan ke landing page CV **Oktarina Safira**, elemen dari referensi dapat dipetakan menjadi:
-- **Monogram:** `OS`
-- **Hero Headline:** `UI/UX` / `DESIGNER` (atau `FRONTEND &` / `UI/UX`)
-- **Tagline:** *"Mengubah ide menjadi pengalaman digital yang menarik, interaktif, dan mudah digunakan."*
-- **Stats Bar:** Jumlah Proyek Desain, Studi Kasus UI/UX, Tools Dikuasai, dan Status Kelulusan/Sertifikasi.
-- **Featured Work:** Kartu pertama menampilkan preview **D'O Coffee – Coffee Shop Website Design** dengan tombol `↗` menuju prototipe Figma.
-- **Contact CTA:** Mengarahkan langsung ke tombol WhatsApp dan tautan LinkedIn `oktarina-safira-156294456`.
+### C. Kartu Produk (*Product Card*)
+- **Susunan Vertikal (Rata Tengah):**
+  1. **Foto Produk:** Di bagian atas kartu dengan rasio rapi dan latar bersih.
+  2. **Nama Produk:** Maksimal 2 baris, rata tengah.
+  3. **Harga & Detail Singkat:** 1 baris di bawah nama (misal harga + berat/stok).
+  4. **Tombol Aksi Kapsul:** Selebar ±80–100% area dalam kartu, sudut penuh (`--radius-pill`), tinggi minimal `40px–44px`.
+- **Pola Kartu Gelap (*Highlight Pattern*):**
+  - Pada grid 4 kolom, kolom ke-4 di tiap baris (atau produk unggulan/*Best Seller*) menggunakan `--bg-card-dark` (`#2E2A25`) dengan teks `--text-on-dark` (`#F7EFE2`). Tombol tetap menggunakan `--btn-bg` dengan border tipis halus `rgba(255, 255, 255, 0.14)` agar tetap terlihat jelas di atas kartu gelap.
